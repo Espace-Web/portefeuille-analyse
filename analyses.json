@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "maj": "2026-12-28T18:26:05Z",
+  "maj": "2026-12-28T18:26:34Z",
   "delais_jours": {"Action": 90, "FNB": 180, "Crypto": 30},
   "analyses": [
     {
@@ -72,6 +72,104 @@
       "fiscalite": "CELI, par le certificat canadien (CDR) en CAD, qui évite la conversion de 1,5 %. Aucun dividende, donc aucune retenue américaine.",
       "options": {"note": 35, "sur": 50, "verdict": "Surveiller", "texte": "100 actions coûtent environ 8 200 $ CA. Résultats avant l'échéance de la fin de janvier."},
       "revoir": {"date": "2027-01-21", "raison": "Résultats, date estimée"}
+    },
+    {
+      "symbole": "XETM", "nom": "iShares S&P/TSX Energy Transition Materials", "type": "FNB", "secteur": "Matériaux", "secteur_detail": "Métaux non énergétiques 84 %, énergie (uranium) 16 %", "pays": "Canada", "pays_detail": "Canada 63 %, États-Unis 22 %",
+      "date": "2026-12-28",
+      "cours": "58,74 $ CA le 24 décembre 2026",
+      "note": 29, "sur": 50, "verdict": "Éviter",
+      "resume": "Le plus varié des fonds de métaux analysés, mais à un point de « Surveiller » et en forte baisse depuis février.",
+      "pour": ["109 titres : cuivre, uranium, lithium", "Frais de 0,59 %, coté en CAD", "18,9 % par an sur 3 ans au 30 novembre 2026"],
+      "contre": ["Recul d'environ 41 % de février à novembre 2026", "Petit fonds : 79 M$ d'actif", "Dépend beaucoup du cuivre, dont un surplus est prévu en 2027"],
+      "perte_severe": 41, "perte_base": "Repli de février à novembre 2026, clôtures hebdomadaires",
+      "risque": "Après 1 an, une perte d'environ 35 % est plausible. La note est à un point du seuil « Surveiller ».",
+      "fiscalite": "CELI. Aucune conversion. La distribution d'environ 0,35 % par an limite l'effet des retenues étrangères."
+    },
+    {
+      "symbole": "XBM", "nom": "iShares S&P/TSX Global Base Metals", "type": "FNB", "secteur": "Matériaux", "secteur_detail": "Métaux non énergétiques 99,6 %", "pays": "Canada", "pays_detail": "Canada 41 %, États-Unis 32 %, Australie 11 %",
+      "date": "2026-12-28",
+      "cours": "26,77 $ CA le 24 décembre 2026",
+      "note": 30, "sur": 50, "verdict": "Surveiller",
+      "resume": "Le plus liquide des trois fonds de métaux analysés, mais il peut perdre plus de 40 % en quelques mois.",
+      "pour": ["471 M$ d'actif, écart moyen de 0,14 %", "Grandes minières : Teck, BHP, Freeport-McMoRan, Rio Tinto", "10,7 % par an sur 5 ans au 30 novembre 2026"],
+      "contre": ["74 % dans dix titres", "Deux replis de plus de 40 % depuis 2022", "Surplus de cuivre prévu en 2027 par l'ICSG"],
+      "perte_severe": 42, "perte_base": "Pire repli de 2026",
+      "risque": "Après 1 an, une perte d'environ 35 % est plausible. La note est juste au seuil : un point de moins donnerait « Éviter ».",
+      "fiscalite": "CELI. Aucune conversion. Distribution d'environ 0,9 % par an, en partie réduite par des retenues étrangères.",
+      "options": {"note": 21, "sur": 50, "verdict": "Éviter", "texte": "Note provisoire : prix et intérêt ouvert non disponibles."}
+    },
+    {
+      "symbole": "ZMT", "nom": "BMO Equal Weight Global Base Metals Hedged to CAD", "type": "FNB", "secteur": "Matériaux", "secteur_detail": "Métaux non énergétiques 96 %", "pays": "Canada", "pays_detail": "Canada 50 %, États-Unis 32 %",
+      "date": "2026-12-28",
+      "cours": "88,44 $ CA le 24 décembre 2026",
+      "note": 23, "sur": 50, "verdict": "Éviter",
+      "resume": "Même thème que XBM, avec plus de petites minières, moins d'échanges et des chutes plus fortes.",
+      "pour": ["Aucun titre au-dessus d'environ 3 %", "Coté en CAD, avec couverture de change", "+79,6 % sur 3 ans au 7 décembre 2026"],
+      "contre": ["Repli de 48 % en 2026", "Environ 2 200 parts échangées par jour", "70,5 M$ d'actif seulement"],
+      "perte_severe": 48, "perte_base": "Pire repli de 2026",
+      "risque": "Après 1 an, une perte d'environ 40 % est plausible. Vendre vite peut coûter cher, car le fonds s'échange peu.",
+      "fiscalite": "CELI. Aucune conversion. La couverture de change peut créer des gains distribués, imposables hors CELI."
+    },
+    {
+      "symbole": "URA", "nom": "Global X Uranium Index (anciennement HURA)", "type": "FNB", "secteur": "Énergie", "secteur_detail": "Filière de l'uranium ; matériaux 54 % selon le classement du fonds", "pays": "Canada", "pays_detail": "Canada 54 %, Kazakhstan 21 %, États-Unis 13 %",
+      "date": "2026-12-28",
+      "cours": "37,78 $ CA le 24 décembre 2026",
+      "note": 24, "sur": 50, "verdict": "Éviter",
+      "resume": "Le prix de l'uranium tient, mais le fonds a perdu environ la moitié de sa valeur depuis janvier. Symbole HURA jusqu'au 30 novembre 2026.",
+      "pour": ["Prix à long terme de l'uranium à un record de 98,50 $ US la livre", "180 M$ d'actif, coté en CAD", "Frais de gestion réduits à 0,69 % plus taxes en décembre 2026"],
+      "contre": ["60 % dans trois titres", "Écart moyen de 0,43 %, élevé", "Seulement 2,1 % par an sur 3 ans au 30 novembre 2026"],
+      "perte_severe": 54, "perte_base": "Repli de janvier à novembre 2026",
+      "risque": "Après 1 an, une perte d'environ 45 % est plausible. L'indice a changé le 1er décembre : la composition est à revérifier.",
+      "fiscalite": "CELI. La version de Toronto évite la conversion qu'exige le fonds américain du même symbole."
+    },
+    {
+      "symbole": "XEG", "nom": "iShares S&P/TSX Capped Energy", "type": "FNB", "secteur": "Énergie", "secteur_detail": "Pétrole et gaz 95 %", "pays": "Canada", "pays_detail": "100 % du fonds",
+      "date": "2026-12-28",
+      "cours": "27,53 $ CA le 24 décembre 2026",
+      "note": 30, "sur": 50, "verdict": "Surveiller",
+      "resume": "Très liquide et rentable, mais la forte hausse de 2026 est déjà passée et un surplus de pétrole est prévu en 2027.",
+      "pour": ["2,1 G$ d'actif, écart de 0,06 %", "26,3 % par an sur 5 ans au 30 novembre 2026", "Distribution de 2,4 %, sociétés canadiennes"],
+      "contre": ["Déjà environ +46 % en 2026", "66 % dans trois titres : Suncor, Canadian Natural, Cenovus", "Repli de 88 % de 2008 à 2020, effacé en 2024 seulement"],
+      "perte_severe": 58, "perte_base": "Pire période de 3 mois, terminée en mars 2020",
+      "risque": "Après 1 an, une perte d'environ 30 % est plausible. La note est juste au seuil : un point de moins donnerait « Éviter ».",
+      "fiscalite": "CELI d'abord. Convient aussi au compte imposable, grâce au crédit d'impôt pour dividendes canadiens.",
+      "options": {"note": 21, "sur": 50, "verdict": "Éviter", "texte": "Note provisoire : prix et intérêt ouvert non disponibles."}
+    },
+    {
+      "symbole": "DRAM", "nom": "Global X Artificial Intelligence Memory Index", "type": "FNB", "secteur": "Technologies de l'information", "secteur_detail": "Environ 96 % du fonds", "pays": "Corée du Sud", "pays_detail": "Corée du Sud 50 %, États-Unis 37 %",
+      "date": "2026-12-28",
+      "cours": "14,08 $ CA le 24 décembre 2026",
+      "note": 23, "sur": 50, "verdict": "Éviter",
+      "resume": "Pari très concentré sur trois fabricants de mémoire, dans un secteur qui alterne pénurie et surplus.",
+      "pour": ["Mémoire HBM de 2027 déjà réservée, selon Samsung et Micron", "Frais de gestion de 0,49 % plus taxes, sous le fonds américain semblable", "Coté en CAD, donc aucune conversion"],
+      "contre": ["77 % dans Samsung, SK Hynix et Micron", "Prix au comptant d'un module de serveur en baisse de 43 % depuis octobre", "Lancé en septembre 2026 : aucun historique"],
+      "perte_severe": 57, "perte_base": "Repli de juin à novembre 2026 du fonds américain semblable (Roundhill), en $ US",
+      "risque": "Après 1 an, une perte d'environ 55 % est plausible. Le fonds a déjà reculé de 45 % en deux mois.",
+      "fiscalite": "CELI pour abriter un gros gain, mais une perte n'y est pas déductible. Version de Toronto en CAD, à ne pas confondre avec le DRAM américain."
+    },
+    {
+      "symbole": "KORX", "nom": "Global X Korea KOSPI 200 Index", "type": "FNB", "secteur": "Technologies de l'information", "secteur_detail": "Technologie 63 %, finance 12 %, industrie 9 %", "pays": "Corée du Sud", "pays_detail": "99,9 % du fonds",
+      "date": "2026-12-28",
+      "cours": "15,69 $ CA le 24 décembre 2026",
+      "note": 22, "sur": 50, "verdict": "Éviter",
+      "resume": "Vendu comme un fonds sur la Corée, il dépend à 57 % de Samsung et de SK Hynix.",
+      "pour": ["Accès simple à la Corée du Sud, coté en CAD", "Frais de gestion de 0,45 % plus taxes", "Environ 200 titres, dont des banques et des industriels"],
+      "contre": ["57 % dans deux fabricants de puces", "4 M$ d'actif : risque de fermeture", "Lancé en septembre 2026 : aucun historique"],
+      "perte_severe": 50, "perte_base": "Repli maximal sur 5 ans d'un fonds américain comparable (EWY)",
+      "risque": "Après 1 an, une perte d'environ 45 % est plausible. L'indice coréen est à plus de 40 % sous son sommet.",
+      "fiscalite": "CELI. Aucune conversion, mais l'impôt coréen retenu sur les dividendes n'y est pas récupérable."
+    },
+    {
+      "symbole": "ACHP", "nom": "Global X Asia Semiconductor Index", "type": "FNB", "secteur": "Technologies de l'information", "secteur_detail": "Environ 93 % du fonds", "pays": "Corée du Sud", "pays_detail": "Corée du Sud 44 %, Taïwan 39 %, Chine 8 %, Japon 7 %",
+      "date": "2026-12-28",
+      "cours": "13,90 $ CA le 24 décembre 2026",
+      "note": 20, "sur": 50, "verdict": "Éviter",
+      "resume": "Un peu mieux réparti que DRAM, mais presque sans échanges et trop petit pour l'instant.",
+      "pour": ["TSMC et MediaTek s'ajoutent aux fabricants de mémoire", "Frais de gestion de 0,49 % plus taxes", "Coté en CAD, donc aucune conversion"],
+      "contre": ["2,1 M$ d'actif : risque de fermeture", "Environ 1 200 parts échangées par jour", "77 % dans quatre titres"],
+      "perte_severe": 42, "perte_base": "Repli observé en deux mois, depuis le lancement de septembre 2026",
+      "risque": "Après 1 an, une perte d'environ 50 % est plausible. Vendre rapidement à un bon prix pourrait être difficile.",
+      "fiscalite": "CELI. Aucune conversion, mais les impôts étrangers sur les dividendes n'y sont pas récupérables."
     },
     {
       "symbole": "ASML", "nom": "ASML Holding", "type": "Action", "secteur": "Technologies de l'information", "pays": "Pays-Bas", 
