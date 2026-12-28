@@ -1,10 +1,11 @@
 {
   "format": 1,
-  "maj": "2026-12-28T17:30:00Z",
+  "maj": "2026-12-28T18:01:31Z",
   "delais_jours": {"Action": 90, "FNB": 180, "Crypto": 30},
   "analyses": [
     {
-      "symbole": "ASML", "nom": "ASML Holding", "type": "Action", "date": "2026-12-28",
+      "symbole": "ASML", "nom": "ASML Holding", "type": "Action", "secteur": "Technologies de l'information", "pays": "Pays-Bas", 
+      "date": "2026-12-28",
       "cours": "1 344,54 $ US le 24 décembre 2026",
       "note": 35, "sur": 50, "verdict": "Surveiller",
       "resume": "Entreprise exceptionnelle, mais une loi américaine attendue au début de janvier menace une partie de ses ventes en Chine.",
@@ -17,7 +18,8 @@
       "revoir": {"date": "2027-01-27", "raison": "Résultats et prévisions pour 2027"}
     },
     {
-      "symbole": "XIC", "nom": "iShares Core S&P/TSX Capped Composite", "type": "FNB", "date": "2026-12-28",
+      "symbole": "XIC", "nom": "iShares Core S&P/TSX Capped Composite", "type": "FNB", "secteur": "Diversifié", "secteur_detail": "Finance 33 %, énergie 18 %, matériaux 18 %", "pays": "Canada", 
+      "date": "2026-12-28",
       "cours": "56,89 $ CA le 24 décembre 2026",
       "note": 40, "sur": 50, "verdict": "Candidat à l'achat",
       "resume": "Excellent fonds canadien sur 5 ans, mais seulement à surveiller si l'argent peut être retiré après 1 an.",
@@ -29,7 +31,8 @@
       "options": {"note": 16, "sur": 50, "verdict": "Éviter", "texte": "Note provisoire : prix et intérêt ouvert non disponibles."}
     },
     {
-      "symbole": "CIBR", "nom": "First Trust Nasdaq Cybersecurity", "type": "FNB", "date": "2026-12-26",
+      "symbole": "CIBR", "nom": "First Trust Nasdaq Cybersecurity", "type": "FNB", "secteur": "Technologies de l'information", "secteur_detail": "Environ 92 % du fonds", "pays": "États-Unis", "pays_detail": "Environ 92 % du fonds", 
+      "date": "2026-12-26",
       "note": 36, "sur": 50, "verdict": "Surveiller",
       "resume": "Bon fonds de cybersécurité, mais un achat massif après +66 % en un an est risqué.",
       "pour": ["Très liquide : 22,5 G$ US d'actif, écart médian de 0,09 %", "Version en CAD offerte à Toronto, frais de 0,75 %", "Demande structurelle en cybersécurité"],
@@ -40,7 +43,8 @@
       "options": {"note": 35, "sur": 50, "verdict": "Surveiller", "texte": "Note provisoire : écart acheteur-vendeur non disponible. Première version de la grille."}
     },
     {
-      "symbole": "HACK", "nom": "Amplify Cybersecurity", "type": "FNB", "date": "2026-12-26",
+      "symbole": "HACK", "nom": "Amplify Cybersecurity", "type": "FNB", "secteur": "Technologies de l'information", "secteur_detail": "Environ 91 % du fonds", "pays": "États-Unis", "pays_detail": "Environ 90 % du fonds", 
+      "date": "2026-12-26",
       "note": 32, "sur": 50, "verdict": "Surveiller",
       "resume": "Il double surtout CIBR, avec un coût de conversion inévitable en CAD.",
       "pour": ["+148 % sur 5 ans, contre +129 % pour CIBR", "Portefeuille ciblé de 25 titres, cybersécurité et défense"],
@@ -51,7 +55,8 @@
       "options": {"note": 29, "sur": 50, "verdict": "Éviter", "texte": "Volume trop mince. Première version de la grille."}
     },
     {
-      "symbole": "PANW", "nom": "Palo Alto Networks", "type": "Action", "date": "2026-12-26",
+      "symbole": "PANW", "nom": "Palo Alto Networks", "type": "Action", "secteur": "Technologies de l'information", "pays": "États-Unis", 
+      "date": "2026-12-26",
       "cours": "500,95 $ US le 24 décembre 2026",
       "note": 29, "sur": 50, "verdict": "Accumuler sur repli",
       "resume": "L'entreprise va bien, mais le cours dépasse la valeur estimée dans les trois scénarios, même le haussier.",
@@ -65,7 +70,8 @@
       "revoir": {"date": "2027-02-23", "raison": "Résultats trimestriels, date estimée"}
     },
     {
-      "symbole": "CRWD", "nom": "CrowdStrike", "type": "Action", "date": "2026-12-26",
+      "symbole": "CRWD", "nom": "CrowdStrike", "type": "Action", "secteur": "Technologies de l'information", "pays": "États-Unis", 
+      "date": "2026-12-26",
       "cours": "259,64 $ US le 24 décembre 2026",
       "note": 28, "sur": 50, "verdict": "Accumuler sur repli",
       "resume": "Société solide, mais son prix exige des années de croissance sans accroc.",
@@ -78,7 +84,8 @@
       "revoir": {"date": "2027-03-01", "raison": "Résultats attendus au début de mars, hypothèse"}
     },
     {
-      "symbole": "LLY", "nom": "Eli Lilly", "type": "Action", "date": "2026-12-26",
+      "symbole": "LLY", "nom": "Eli Lilly", "type": "Action", "secteur": "Soins de santé", "pays": "États-Unis", 
+      "date": "2026-12-26",
       "cours": "1 349,81 $ US le 24 décembre 2026",
       "note": null, "verdict": "Non noté",
       "resume": "Excellente entreprise, mais le cours paie déjà presque toute la bonne histoire : environ 5 % par an dans le scénario de base.",
@@ -90,7 +97,8 @@
       "valeur": {"baissier": "396 $ US", "base": "1 115 $ US", "haussier": "1 831 $ US"}
     },
     {
-      "symbole": "MOG.A", "nom": "Moog", "type": "Action", "date": "2026-12-26",
+      "symbole": "MOG.A", "nom": "Moog", "type": "Action", "secteur": "Industrie", "pays": "États-Unis", 
+      "date": "2026-12-26",
       "cours": "340,94 $ US le 24 décembre 2026",
       "note": 30, "sur": 50, "verdict": "Surveiller",
       "resume": "Rentable et en croissance dans ses quatre divisions, mais le titre se paie cher.",
@@ -102,7 +110,8 @@
       "options": {"note": 13, "sur": 50, "verdict": "Éviter", "texte": "Presque aucun contrat ouvert près du cours."}
     },
     {
-      "symbole": "OUST", "nom": "Ouster", "type": "Action", "date": "2026-12-26",
+      "symbole": "OUST", "nom": "Ouster", "type": "Action", "secteur": "Technologies de l'information", "pays": "États-Unis", 
+      "date": "2026-12-26",
       "cours": "28,91 $ US le 24 décembre 2026",
       "note": 19, "sur": 50, "verdict": "Éviter",
       "resume": "Croît vite, mais perd de l'argent et peut perdre plus de la moitié de sa valeur en quelques mois.",
