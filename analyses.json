@@ -1,0 +1,139 @@
+{
+  "format": 1,
+  "maj": "2026-12-28T17:30:00Z",
+  "delais_jours": {"Action": 90, "FNB": 180, "Crypto": 30},
+  "analyses": [
+    {
+      "symbole": "ASML", "nom": "ASML Holding", "type": "Action", "date": "2026-12-28",
+      "cours": "1 344,54 $ US le 24 décembre 2026",
+      "note": 35, "sur": 50, "verdict": "Surveiller",
+      "resume": "Entreprise exceptionnelle, mais une loi américaine attendue au début de janvier menace une partie de ses ventes en Chine.",
+      "pour": ["Seul fabricant de machines EUV, indispensables aux puces les plus avancées", "Ventes de 2026 prévues en hausse de 35 à 38 %", "Marge d'exploitation de 38,6 %"],
+      "contre": ["Action chère : 22,2 fois le bénéfice prévu et 27,5 fois le BAIIA", "La Chine représente environ 20 % des ventes prévues en 2026", "Dépend d'un seul fournisseur d'optiques, Zeiss"],
+      "perte_severe": 57, "perte_base": "Pire repli sur 5 ans, de septembre 2021 à octobre 2022",
+      "risque": "Après 1 an, une perte d'environ 340 $ par tranche de 1 000 $ est plausible, selon le mouvement que reflètent les options.",
+      "fiscalite": "CELI, par le certificat canadien (CDR) en CAD, qui évite la conversion de 1,5 %. Retenue de 15 % sur un très petit dividende, soit environ 0,09 % par an.",
+      "options": {"note": 28, "sur": 50, "verdict": "Éviter", "texte": "100 actions coûtent environ 199 000 $ CA."},
+      "revoir": {"date": "2027-01-27", "raison": "Résultats et prévisions pour 2027"}
+    },
+    {
+      "symbole": "XIC", "nom": "iShares Core S&P/TSX Capped Composite", "type": "FNB", "date": "2026-12-28",
+      "cours": "56,89 $ CA le 24 décembre 2026",
+      "note": 40, "sur": 50, "verdict": "Candidat à l'achat",
+      "resume": "Excellent fonds canadien sur 5 ans, mais seulement à surveiller si l'argent peut être retiré après 1 an.",
+      "pour": ["Frais de 0,06 % par an", "Très liquide : écart moyen de 0,03 %", "Coté en CAD, donc aucune conversion"],
+      "contre": ["69 % en finance, énergie et matériaux", "Presque rien en cybersécurité, en santé ou en robotique", "Un FNB mondial tout-en-un peut déjà en contenir environ 25 %"],
+      "perte_severe": 38, "perte_base": "Pire période de 1 an depuis 1985, avec reconstitution avant 2001",
+      "risque": "27,5 % des périodes de 1 an ont été perdantes, contre 13,9 % sur 3 ans et 5,5 % sur 5 ans. La note est juste au seuil : un point de moins donnerait « Surveiller ».",
+      "fiscalite": "CELI d'abord. Convient aussi au compte imposable, grâce au crédit d'impôt pour dividendes canadiens.",
+      "options": {"note": 16, "sur": 50, "verdict": "Éviter", "texte": "Note provisoire : prix et intérêt ouvert non disponibles."}
+    },
+    {
+      "symbole": "CIBR", "nom": "First Trust Nasdaq Cybersecurity", "type": "FNB", "date": "2026-12-26",
+      "note": 36, "sur": 50, "verdict": "Surveiller",
+      "resume": "Bon fonds de cybersécurité, mais un achat massif après +66 % en un an est risqué.",
+      "pour": ["Très liquide : 22,5 G$ US d'actif, écart médian de 0,09 %", "Version en CAD offerte à Toronto, frais de 0,75 %", "Demande structurelle en cybersécurité"],
+      "contre": ["Déjà +66 % en 2026", "Les dix premiers titres pèsent 59 %", "Dernier grand repli long : 619 jours"],
+      "perte_severe": 31, "perte_base": "Repli maximal sur 5 ans",
+      "risque": "Un retrait après 1 an peut forcer une vente à perte, avec un recul plausible de 30 % ou plus.",
+      "fiscalite": "CELI, de préférence avec la version en CAD pour éviter 1,5 % de conversion à l'achat et à la vente. La retenue américaine coûte environ 0,06 % par an.",
+      "options": {"note": 35, "sur": 50, "verdict": "Surveiller", "texte": "Note provisoire : écart acheteur-vendeur non disponible. Première version de la grille."}
+    },
+    {
+      "symbole": "HACK", "nom": "Amplify Cybersecurity", "type": "FNB", "date": "2026-12-26",
+      "note": 32, "sur": 50, "verdict": "Surveiller",
+      "resume": "Il double surtout CIBR, avec un coût de conversion inévitable en CAD.",
+      "pour": ["+148 % sur 5 ans, contre +129 % pour CIBR", "Portefeuille ciblé de 25 titres, cybersécurité et défense"],
+      "contre": ["Déjà +90 % en 2026", "Aucune version en CAD trouvée", "Moins liquide et un peu plus cher que CIBR (0,60 %)"],
+      "perte_severe": 33, "perte_base": "Repli maximal sur 5 ans",
+      "risque": "Le dernier grand repli a duré 745 jours. Un recul de 30 % ou plus est plausible si l'argent sort après 1 an.",
+      "fiscalite": "CELI. Conversion de 1,5 % à l'achat et à la vente sans compte USD, plus la retenue américaine de 15 % sur les dividendes.",
+      "options": {"note": 29, "sur": 50, "verdict": "Éviter", "texte": "Volume trop mince. Première version de la grille."}
+    },
+    {
+      "symbole": "PANW", "nom": "Palo Alto Networks", "type": "Action", "date": "2026-12-26",
+      "cours": "500,95 $ US le 24 décembre 2026",
+      "note": 29, "sur": 50, "verdict": "Accumuler sur repli",
+      "resume": "L'entreprise va bien, mais le cours dépasse la valeur estimée dans les trois scénarios, même le haussier.",
+      "pour": ["Revenus récurrents de nouvelle génération en hausse de 66 %, acquisitions comprises", "Marge de flux disponible de 34 % sur 12 mois", "9,1 G$ US de liquidités contre 1,9 G$ US de dette convertible"],
+      "contre": ["114 fois le bénéfice prévu", "Nombre d'actions en hausse de 22 % en un an", "Objectif de marge de trésorerie pour 2028 abaissé"],
+      "perte_severe": 78, "perte_base": "Scénario baissier sur 5 ans (71 à 78 %) ; pire repli passé : 48 %",
+      "risque": "Un simple retour à la valeur de base coûterait de 54 à 70 %. Le titre a gagné 172 % en 2026, bien plus vite que ses ventes.",
+      "fiscalite": "CELI, par le certificat canadien (CDR) en CAD. Aucun dividende, donc aucune retenue américaine.",
+      "options": {"note": 29, "sur": 50, "verdict": "Éviter", "texte": "100 actions coûtent environ 71 800 $ CA."},
+      "valeur": {"baissier": "71 à 95 $ US", "base": "152 à 228 $ US", "haussier": "330 à 394 $ US"},
+      "revoir": {"date": "2027-02-23", "raison": "Résultats trimestriels, date estimée"}
+    },
+    {
+      "symbole": "CRWD", "nom": "CrowdStrike", "type": "Action", "date": "2026-12-26",
+      "cours": "259,64 $ US le 24 décembre 2026",
+      "note": 28, "sur": 50, "verdict": "Accumuler sur repli",
+      "resume": "Société solide, mais son prix exige des années de croissance sans accroc.",
+      "pour": ["Revenus récurrents annuels de 6,26 G$ US, en hausse de 27 %", "Peu de dette : 0,75 G$ US contre 5,4 G$ US de liquidités", "Marge de flux disponible de 30 %"],
+      "contre": ["168 fois le bénéfice prévu", "Achat de Zscaler, 43,9 G$ US en actions : dilution d'environ 14 %", "La rémunération en actions coûte 23 % des revenus"],
+      "perte_severe": 68, "perte_base": "Pire repli passé",
+      "risque": "Une répétition de ce repli ramènerait 1 000 $ à environ 320 $.",
+      "fiscalite": "CELI, par le certificat canadien (CDR) en CAD. Aucun dividende, donc aucune retenue américaine.",
+      "options": {"note": 32, "sur": 50, "verdict": "Surveiller", "texte": "100 actions coûtent environ 37 200 $ CA. Les spreads exigent un compte sur marge."},
+      "revoir": {"date": "2027-03-01", "raison": "Résultats attendus au début de mars, hypothèse"}
+    },
+    {
+      "symbole": "LLY", "nom": "Eli Lilly", "type": "Action", "date": "2026-12-26",
+      "cours": "1 349,81 $ US le 24 décembre 2026",
+      "note": null, "verdict": "Non noté",
+      "resume": "Excellente entreprise, mais le cours paie déjà presque toute la bonne histoire : environ 5 % par an dans le scénario de base.",
+      "pour": ["Ventes de 86,5 G$ US sur 12 mois, contre 65,2 G$ US en 2025", "Marge et ventes de 2026 bien au-dessus des prévisions de février", "Relève : le rétatrutide a fait perdre 28 % du poids, contre 23 % pour Zepbound"],
+      "contre": ["Un seul médicament, le tirzépatide, fait 65 % des ventes", "Prix en baisse de 15 %", "Il faudrait environ 19 % de croissance par an pour viser un rendement de 15 %"],
+      "perte_severe": 58, "perte_base": "Scénario baissier en 2031, avant dividendes",
+      "risque": "En 2026 seulement, le titre est passé de 850 à 1 475 $ US. Après un an, c'est surtout l'humeur du marché qui décide.",
+      "fiscalite": "CELI, par le certificat canadien (CDR) en CAD. La retenue de 15 % sur le dividende coûte environ 0,08 % par an.",
+      "valeur": {"baissier": "396 $ US", "base": "1 115 $ US", "haussier": "1 831 $ US"}
+    },
+    {
+      "symbole": "MOG.A", "nom": "Moog", "type": "Action", "date": "2026-12-26",
+      "cours": "340,94 $ US le 24 décembre 2026",
+      "note": 30, "sur": 50, "verdict": "Surveiller",
+      "resume": "Rentable et en croissance dans ses quatre divisions, mais le titre se paie cher.",
+      "pour": ["307 M$ US de flux disponible en 2026", "Pièces critiques certifiées, difficiles à remplacer", "Moins cher que Curtiss-Wright et Woodward"],
+      "contre": ["26 fois le bénéfice", "Croissance ralentie prévue en 2027 : +9 % de ventes", "Aucune version en CAD trouvée"],
+      "perte_severe": 60, "perte_base": "Choc comparable à celui de 2020",
+      "risque": "Après 1 an, une perte d'environ 35 % est plausible. La note est juste au seuil : un point de moins donnerait « Éviter ».",
+      "fiscalite": "CELI. Conversion de 1,5 % à l'achat et à la vente. La retenue de 15 % sur le dividende coûte environ 0,05 % par an.",
+      "options": {"note": 13, "sur": 50, "verdict": "Éviter", "texte": "Presque aucun contrat ouvert près du cours."}
+    },
+    {
+      "symbole": "OUST", "nom": "Ouster", "type": "Action", "date": "2026-12-26",
+      "cours": "28,91 $ US le 24 décembre 2026",
+      "note": 19, "sur": 50, "verdict": "Éviter",
+      "resume": "Croît vite, mais perd de l'argent et peut perdre plus de la moitié de sa valeur en quelques mois.",
+      "pour": ["421 M$ US de liquidités, aucun emprunt au bilan", "Exposition directe aux robots et à l'IA", "Revenus en hausse de 50 % au 3e trimestre, acquisition comprise"],
+      "contre": ["Perte de 49,7 M$ US en 9 mois", "Dilution : 200 M$ US d'actions vendues en juillet", "Livraisons de lidars en recul au 3e trimestre"],
+      "perte_severe": 83, "perte_base": "Repli comparable à celui de 2022",
+      "risque": "Après 1 an, une perte d'environ 60 % est plausible. Le concurrent chinois Hesai livre environ 100 fois plus de lidars et il est rentable.",
+      "fiscalite": "Le CELI abrite un gros gain, mais une perte n'y est pas déductible. Conversion de 1,5 % à l'achat et à la vente.",
+      "options": {"note": 31, "sur": 50, "verdict": "Surveiller", "texte": "Petite taille seulement. La prime d'un call peut être perdue en entier."}
+    },
+    {
+      "symbole": "SOL", "nom": "Solana", "type": "Crypto", "date": "2026-12-26",
+      "cours": "60,24 $ US le 26 décembre 2026",
+      "note": 34, "sur": 50, "verdict": "Conserver",
+      "resume": "L'usage est réel, mais la dilution et la volatilité excluent un gros poids.",
+      "pour": ["4,06 G$ US de valeur déposée sur le réseau", "1,29 G$ US d'échanges décentralisés par jour", "FNB au comptant canadiens admissibles au CELI"],
+      "contre": ["Aucune offre maximale, inflation de 3,52 % par an", "Le staking net, environ 3,2 %, ne compense pas cette inflation", "Applications fragiles : 9,86 M$ US perdus par Hylo le 11 décembre"],
+      "perte_severe": 63, "perte_base": "Du sommet au creux en 12 mois",
+      "risque": "Une perte de plus de la moitié est plausible sur 1 à 5 ans. C'est arrivé cette année : −52 % en 12 mois.",
+      "fiscalite": "FNB au comptant dans le CELI pour abriter les gains. En détention directe, échanger un jeton contre un autre est imposable et le staking est généralement un revenu."
+    },
+    {
+      "symbole": "XRP", "nom": "XRP", "type": "Crypto", "date": "2026-12-26",
+      "cours": "0,81 $ US le 26 décembre 2026",
+      "note": 28, "sur": 50, "verdict": "Spéculatif",
+      "resume": "Le réseau est solide, mais son usage profite peu au jeton.",
+      "pour": ["Réseau actif depuis 2012", "Offre maximale fixe de 100 G de jetons", "FNB au comptant canadiens admissibles au CELI"],
+      "contre": ["Seulement 26 M$ US de valeur déposée", "30,1 G de jetons encore sous séquestre chez Ripple", "Aucun revenu passif"],
+      "perte_severe": 69, "perte_base": "Du sommet au creux en 12 mois",
+      "risque": "Une perte de plus de la moitié est plausible sur 1 à 5 ans. C'est arrivé cette année : −57 % en 12 mois. Note à 2 points du seuil « Conserver ».",
+      "fiscalite": "FNB au comptant dans le CELI pour abriter les gains. En détention directe, la moitié du gain est imposable et échanger un jeton contre un autre compte comme une vente."
+    }
+  ]
+}
