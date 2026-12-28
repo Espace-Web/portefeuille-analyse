@@ -1,8 +1,45 @@
 {
   "format": 1,
-  "maj": "2026-12-28T23:15:51Z",
+  "maj": "2026-12-28T23:51:27Z",
   "delais_jours": {"Action": 90, "FNB": 180, "Crypto": 30},
   "analyses": [
+    {
+      "symbole": "XEQT", "nom": "iShares Core Equity ETF Portfolio", "type": "FNB", "secteur": "Diversifié", "secteur_detail": "Actions du monde entier, tous les secteurs", "pays": "États-Unis", "pays_detail": "États-Unis 45 %, Canada 25 %, autres pays développés 24 %, pays émergents 5 %",
+      "date": "2026-12-28",
+      "cours": "44,81 $ CA le 24 décembre 2026",
+      "note": 39, "sur": 50, "verdict": "Surveiller",
+      "resume": "Fonds mondial tout-en-un, peu coûteux, à un point de « Candidat à l'achat ». Solide sur 5 ans, moins adapté si l'argent peut être retiré après 1 an.",
+      "pour": ["Frais de 0,19 % par an, rééquilibrage inclus", "Actions du monde entier en un seul fonds", "Très liquide et coté en CAD, donc aucune conversion"],
+      "contre": ["100 % en actions, rien pour amortir une chute", "Plus d'un an pour effacer le repli de 2022", "Lancé en 2019 : n'a pas traversé la crise de 2008"],
+      "perte_severe": 19, "perte_base": "Pire repli de 2022 ; le fonds, lancé en 2019, n'a pas connu 2008",
+      "risque": "Après 1 an, une perte d'environ 35 % est plausible dans une crise. La note est à un point du seuil : un point de plus donnerait « Candidat à l'achat ».",
+      "fiscalite": "CELI d'abord. Les retenues étrangères sur dividendes y coûtent environ 0,2 % par an (estimation). Hors CELI, les distributions sont imposées chaque année."
+    },
+    {
+      "symbole": "BOTZ", "nom": "Global X Robotics & Artificial Intelligence Index (Toronto, ex-RBOT)", "type": "FNB", "secteur": "Industrie", "secteur_detail": "Industrie 52 %, technologie 16 %, santé 13 %", "pays": "États-Unis", "pays_detail": "États-Unis 33 %, Japon 31 %, Chine 18 %",
+      "date": "2026-12-28",
+      "cours": "28,88 $ CA le 24 décembre 2026",
+      "note": 20, "sur": 50, "verdict": "Éviter",
+      "resume": "La robotique progresse, mais le fonds est coûteux, peu échangé et perdant sur 5 ans. Symbole RBOT jusqu'au 30 novembre 2026.",
+      "pour": ["Installations de robots prévues en hausse de 9 % en 2026", "Présence mondiale : États-Unis, Japon et Chine", "Coté en CAD, donc aucune conversion"],
+      "contre": ["Recul de 5,0 % par an sur 5 ans au 30 novembre 2026", "4,3 points de moins que son indice par an sur 3 ans", "Petit fonds : 57 M$ d'actif, environ 3 000 parts par jour"],
+      "perte_severe": 44, "perte_base": "Année civile 2022",
+      "risque": "Après 1 an, une perte d'environ 45 % est plausible. Le fonds a reculé de 34 % de mai à novembre 2026.",
+      "fiscalite": "CELI pour abriter un gain, mais une perte n'y est pas déductible. Version de Toronto en CAD, à ne pas confondre avec le BOTZ américain."
+    },
+    {
+      "symbole": "SMH", "nom": "VanEck Semiconductor ETF", "type": "FNB", "secteur": "Technologies de l'information", "secteur_detail": "Semi-conducteurs, environ 100 %", "pays": "États-Unis", "pays_detail": "États-Unis 78 %, Taïwan 10 %, Pays-Bas 6 %",
+      "date": "2026-12-28",
+      "cours": "451,88 $ US le 28 décembre 2026",
+      "note": 32, "sur": 50, "verdict": "Surveiller",
+      "resume": "Très grand fonds de puces, liquide et à prix modéré, mais concentré et sujet à des chutes de 40 % ou plus.",
+      "pour": ["Environ 12 fois les bénéfices prévus à la mi-décembre", "Ventes de puces prévues en hausse de plus de 40 % en 2027, selon BofA", "58 G$ US d'actif et frais de 0,35 %"],
+      "contre": ["65 % dans dix titres, dont 15 % dans Nvidia", "Recul de 40 % de juin à novembre 2026", "Croissance prévue de seulement 8 % en 2028, selon BofA"],
+      "perte_severe": 45, "perte_base": "Pire repli sur 5 ans, de décembre 2021 à octobre 2022, en $ US",
+      "risque": "Après 1 an, une perte d'environ 50 % est plausible. La note est à 2 points du seuil « Éviter ».",
+      "fiscalite": "CELI. Conversion de 1,5 % à l'achat et à la vente avec un compte en CAD ; XCHP offre un thème semblable en CAD, avec un autre indice.",
+      "options": {"note": 33, "sur": 50, "verdict": "Surveiller", "texte": "Très liquides, mais 100 parts coûtent environ 64 900 $ CA."}
+    },
     {
       "symbole": "AMAT", "nom": "Applied Materials", "type": "Action", "secteur": "Technologies de l'information", "pays": "États-Unis",
       "date": "2026-12-28",
