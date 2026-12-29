@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "maj": "2026-12-29T04:19:22Z",
+  "maj": "2026-12-29T12:49:21Z",
   "delais_jours": {"Action": 90, "FNB": 180, "Crypto": 30},
   "analyses": [
     {
@@ -2079,6 +2079,175 @@
       "risque": "Après 1 an, une perte d'environ 60 % est plausible. Le concurrent chinois Hesai livre environ 100 fois plus de lidars et il est rentable.",
       "fiscalite": "Le CELI abrite un gros gain, mais une perte n'y est pas déductible. Conversion de 1,5 % à l'achat et à la vente.",
       "options": {"note": 31, "sur": 50, "verdict": "Surveiller", "texte": "Petite taille seulement. La prime d'un call peut être perdue en entier."}
+    },
+    {
+      "symbole": "XLV",
+      "nom": "State Street Health Care Select Sector SPDR ETF",
+      "type": "FNB",
+      "secteur": "Soins de santé",
+      "secteur_detail": "Pharmaceutiques 36 %, biotechnologie 21 %, services et assureurs 16 %, appareils 15 %",
+      "pays": "États-Unis",
+      "pays_detail": "Titres du S&P 500, presque tous américains",
+      "date": "2026-12-29",
+      "cours": "181,35 $ US le 28 décembre 2026",
+      "note": 34,
+      "sur": 50,
+      "verdict": "Surveiller",
+      "resume": "La santé américaine presque sans frais, avec un tiers du fonds dans LLY, JNJ et ABBV. Le secteur se paie cher après sa hausse.",
+      "pour": [
+        "Frais de 0,08 % et écart de 0,01 %",
+        "47,4 G$ US d'actif, très liquide",
+        "Bénéfices du secteur : +22 % prévus en 2027, selon LSEG"
+      ],
+      "contre": [
+        "60 % dans dix titres, dont 16 % dans Eli Lilly",
+        "Environ 20 % de hausse depuis juin 2026",
+        "Valorisation du secteur au plus haut en dix ans en novembre"
+      ],
+      "perte_severe": 17,
+      "perte_base": "Repli de 2024-2025, dividendes compris ; 39 % de 2007 à 2009",
+      "risque": "Après 1 an, une perte d'environ 25 % est plausible. Un fonds semblable a mis 15 mois à effacer le repli de 2024-2025.",
+      "fiscalite": "CELI. Conversion de 1,5 % à l'achat et à la vente avec un compte en CAD, évitée avec ZXLV. Retenue sur dividendes d'environ 0,22 % par an.",
+      "options": {
+        "note": 31,
+        "sur": 50,
+        "verdict": "Surveiller",
+        "texte": "100 parts coûtent environ 26 000 $ CA."
+      },
+      "revoir": {
+        "date": "2027-02-03",
+        "raison": "Résultats des grandes pharmaceutiques et liste de médicaments négociés par Medicare, dates estimées"
+      }
+    },
+    {
+      "symbole": "ZXLV",
+      "nom": "BMO SPDR Health Care Select Sector Index ETF",
+      "type": "FNB",
+      "secteur": "Soins de santé",
+      "secteur_detail": "Détient XLV : pharmaceutiques 36 %, biotechnologie 21 %, services et assureurs 16 %",
+      "pays": "États-Unis",
+      "pays_detail": "Titres du S&P 500, presque tous américains",
+      "date": "2026-12-29",
+      "cours": "36,81 $ CA le 24 décembre 2026",
+      "note": 32,
+      "sur": 50,
+      "verdict": "Surveiller",
+      "resume": "XLV en dollars canadiens, sans conversion, mais dans un petit fonds peu échangé.",
+      "pour": [
+        "Coté en CAD, donc aucune conversion",
+        "Frais de 0,21 %",
+        "Mêmes titres que XLV, à 99,99 %"
+      ],
+      "contre": [
+        "34 M$ d'actif seulement",
+        "Peu d'échanges : ordre à cours limité conseillé",
+        "60 % dans dix titres, dont 16 % dans Eli Lilly"
+      ],
+      "perte_severe": 17,
+      "perte_base": "Repli de XLV en 2024-2025, en USD ; ZXLV n'existe que depuis février 2025",
+      "risque": "Après 1 an, une perte d'environ 25 % est plausible. Verdict fragile : à 2 points du seuil de 30.",
+      "fiscalite": "CELI. Aucune conversion ; la retenue américaine sur dividendes coûte quand même environ 0,22 % par an.",
+      "revoir": {
+        "date": "2027-02-03",
+        "raison": "Résultats des grandes pharmaceutiques et liste de médicaments négociés par Medicare, dates estimées"
+      }
+    },
+    {
+      "symbole": "TDOC",
+      "nom": "TD Global Healthcare Leaders Index ETF",
+      "type": "FNB",
+      "secteur": "Soins de santé",
+      "secteur_detail": "Santé, environ 94 % ; une centaine de titres à poids presque égaux",
+      "pays": "États-Unis",
+      "pays_detail": "États-Unis 61 %, Union européenne 20 %, reste de l'Europe 8 %, Japon 7 %",
+      "date": "2026-12-29",
+      "cours": "23,07 $ CA le 24 décembre 2026",
+      "note": 32,
+      "sur": 50,
+      "verdict": "Surveiller",
+      "resume": "La santé mondiale à poids presque égaux : le plus diversifié du lot, mais il profite moins des géants américains.",
+      "pour": [
+        "Dix titres ne font que 21 % du fonds",
+        "Coté en CAD, donc aucune conversion",
+        "C/B prévisionnel de 17,7 à la fin d'octobre"
+      ],
+      "contre": [
+        "Frais totaux de 0,43 %",
+        "Environ 0,5 point de retard par an sur l'indice",
+        "160 M$ d'actif, écart de 0,18 %"
+      ],
+      "perte_severe": 19,
+      "perte_base": "Repli de 2024-2025 d'un fonds mondial comparable (IXJ), en USD ; chiffre propre au fonds non disponible",
+      "risque": "Après 1 an, une perte d'environ 25 % est plausible. Verdict fragile : à 2 points du seuil de 30.",
+      "fiscalite": "CELI. Aucune conversion ; retenues étrangères sur dividendes d'environ 0,2 % par an (estimation)."
+    },
+    {
+      "symbole": "XHC",
+      "nom": "iShares Global Healthcare Index ETF (couvert en CAD)",
+      "type": "FNB",
+      "secteur": "Soins de santé",
+      "secteur_detail": "Santé, environ 97 % ; détient le fonds américain IXJ",
+      "pays": "États-Unis",
+      "pays_detail": "États-Unis 72 %, Suisse 10 %",
+      "date": "2026-12-29",
+      "cours": "79,18 $ CA vers le 18 décembre 2026",
+      "note": 28,
+      "sur": 50,
+      "verdict": "Éviter",
+      "resume": "La santé mondiale couverte contre le change, mais trois fois plus chère que ZXLV et moins performante que XLV sur 3 et 5 ans.",
+      "pour": [
+        "649 M$ d'actif, écart de 0,15 %",
+        "110 titres de plusieurs pays",
+        "Coté en CAD, donc aucune conversion"
+      ],
+      "contre": [
+        "Frais de 0,66 %",
+        "4,8 % par an sur 5 ans au 30 septembre 2026",
+        "0,45 point de retard par an sur l'indice"
+      ],
+      "perte_severe": 19,
+      "perte_base": "Repli de 2024-2025 du fonds détenu (IXJ), en USD",
+      "risque": "Après 1 an, une perte d'environ 25 % est plausible. Verdict fragile : à 2 points de « Surveiller ».",
+      "fiscalite": "CELI. Aucune conversion ; retenues sur dividendes d'au moins 0,25 % par an."
+    },
+    {
+      "symbole": "PPH",
+      "nom": "VanEck Pharmaceutical ETF",
+      "type": "FNB",
+      "secteur": "Soins de santé",
+      "secteur_detail": "Pharmaceutiques et distributeurs de médicaments",
+      "pays": "États-Unis",
+      "pays_detail": "États-Unis 68 %, Royaume-Uni 12 %, Danemark 6 %",
+      "date": "2026-12-29",
+      "cours": "117,66 $ US le 28 décembre 2026",
+      "note": 26,
+      "sur": 50,
+      "verdict": "Éviter",
+      "resume": "Surtout un pari sur Eli Lilly, à 23 % du fonds, pour des frais quatre fois plus élevés que ceux de XLV.",
+      "pour": [
+        "15 % par an sur 3 ans, en USD",
+        "857 M$ US d'actif",
+        "Un peu mieux que son indice sur 5 ans"
+      ],
+      "contre": [
+        "72 % dans dix titres, dont 23 % dans Eli Lilly",
+        "Brevets du Keytruda de Merck : échéances à partir de 2028",
+        "Frais de 0,36 %"
+      ],
+      "perte_severe": 21,
+      "perte_base": "Repli d'avril à septembre 2022, effacé en janvier 2024 ; 36 % de 2015 à 2020",
+      "risque": "Après 1 an, une perte d'environ 30 % est plausible.",
+      "fiscalite": "CELI. Conversion de 1,5 % à l'achat et à la vente avec un compte en CAD. Retenue sur dividendes d'environ 0,28 % par an.",
+      "options": {
+        "note": 15,
+        "sur": 50,
+        "verdict": "Éviter",
+        "texte": "Très peu échangées ; 100 parts coûtent environ 16 900 $ CA."
+      },
+      "revoir": {
+        "date": "2027-02-03",
+        "raison": "Résultats des grandes pharmaceutiques et liste de médicaments négociés par Medicare, dates estimées"
+      }
     }
   ]
 }
